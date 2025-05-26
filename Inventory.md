@@ -1,7 +1,7 @@
 # Inventory
 ## Development
 * GitHub
-* EchoAPI
+* [EchoAPI](https://app.echoapi.com/)
 
 ## Infrastructure
 * Docker
